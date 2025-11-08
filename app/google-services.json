@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "445157024161",
+    "project_id": "fir-tracker-c9409",
+    "storage_bucket": "fir-tracker-c9409.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:445157024161:android:692578ee040842d3f1ebe0",
+        "android_client_info": {
+          "package_name": "com.example.firebasetracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCGzedP6Ha-o9xzU-Kl-tBRyK1nlmI3Fw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
